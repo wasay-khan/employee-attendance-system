@@ -1,0 +1,7 @@
+# Build artifacts
+attendance
+*.o
+*.out
+
+# Test scratch folders
+tests/tmp_run/
